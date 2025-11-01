@@ -1,0 +1,19 @@
+.instruments-list__title {
+    flex-grow: 1;
+}
+
+
+.instruments-list__title:hover {
+    box-shadow: 0 0 10px rgba(25, 118, 210, 0.5), 0 0 20px rgba(25, 118, 210, 0.3), 0 0 30px rgba(25, 118, 210, 0.2);
+}
+
+
+/* .instruments-list__refresh-btn can be customized for refresh button styling */
+
+.instruments-list__item {
+    transition: box-shadow 0.3s ease;
+}
+
+.instruments-list__item:hover {
+    box-shadow: 0 0 10px rgba(25, 118, 210, 0.5), 0 0 20px rgba(25, 118, 210, 0.3), 0 0 30px rgba(25, 118, 210, 0.2);
+}
