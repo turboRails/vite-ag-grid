@@ -1,15 +1,23 @@
-import React from "react";
-import { Container, Box } from "@mui/material";
-import InstrumentsList from "./components/InstrumentsList";
+import { ThemeProvider } from '@/theme';
+import { ErrorBoundary } from '@/components';
+import Routes from '@/routes';
+import { Provider } from 'react-redux';
+import { store } from './store';
 
-const App: React.FC = () => {
+/**
+ * Root Application Component
+ * @component MainApp
+ */
+const MainApp = () => {
   return (
-    <Container maxWidth="md">
-      <Box my={4}>
-        <InstrumentsList />
-      </Box>
-    </Container>
+    <ErrorBoundary name="App">
+      <Provider store={store}>
+        <ThemeProvider>
+          <Routes />
+        </ThemeProvider>
+      </Provider>
+    </ErrorBoundary>
   );
 };
 
-export default App;
+export default MainApp;

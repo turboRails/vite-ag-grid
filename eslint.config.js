@@ -21,6 +21,8 @@ const eslintConfig = tseslint.config(
       ...reactHooks.configs.recommended.rules,
       'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
       '@typescript-eslint/no-unused-expressions': 'off', // Allow IS_DEBUG && console.log('foo')
+      '@typescript-eslint/no-unused-vars': 'off', // Handled by TS compiler
+
     },
   }
 );

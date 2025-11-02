@@ -1,3 +1,6 @@
+@import "ag-grid-community/styles/ag-grid.css";
+@import "ag-grid-community/styles/ag-theme-balham.css";
+
 .instruments-list__title {
     flex-grow: 1;
 }
@@ -16,4 +19,12 @@
 
 .instruments-list__item:hover {
     box-shadow: 0 0 10px rgba(25, 118, 210, 0.5), 0 0 20px rgba(25, 118, 210, 0.3), 0 0 30px rgba(25, 118, 210, 0.2);
+}
+
+.instruments-list__selected-pre {
+    background: #f5f5f5;
+    padding: 12px;
+    border-radius: 6px;
+    overflow: auto;
+    max-height: 240px;
 }
