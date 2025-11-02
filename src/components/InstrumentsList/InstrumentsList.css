@@ -28,3 +28,10 @@
     overflow: auto;
     max-height: 240px;
 }
+
+/* Placeholder style for empty name cells inside ag-grid */
+.ag-cell--placeholder {
+    color: rgba(255, 255, 255, 0.6);
+    /* slightly muted on dark theme */
+    font-style: italic;
+}
